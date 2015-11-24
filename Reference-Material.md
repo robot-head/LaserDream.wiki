@@ -1,5 +1,6 @@
 Safety
 - [ILDA Laser Show Safety - Basic Principles](http://www.laserist.org/safety-basics.htm)
+- [ILDA Laser Show Safety - Comprehensive One-Stop Site](http://www.lasershowsafety.info/)
 
 ILDA Technical Standards 
 - http://www.laserist.org/technical.htm

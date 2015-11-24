@@ -18,3 +18,11 @@
 + Operator sees a flashing beat throbber indicator and continues tapping until very close to the right tempo
 + Operator nudges tempo up or down using keyboard press, mouse click on nudge buttons, or midi/osc message until tempo is exactly right
 + Operator retriggers downbeat / start of bar via keyboard press, mouse click on retrigger button, or midi/osc message
+
+*** Active operation from laser desk, beat matching from midi clock
+
++ Operator wants to time a pattern to the music in the performance space
++ Operator selects midi port, channel to receive midi clock from
++ Operator enables beat from midi clock via button
++ Operator sees a flashing beat throbber indicator when midi clock mode is enabled
+

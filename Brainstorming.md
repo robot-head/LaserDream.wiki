@@ -7,7 +7,11 @@
 
 What is the basic unit of laser control? An X-Y move? Are individual moves linear, or is a curve applied in hardware?
 
-Safety features: confine to volume? What is guaranteed in hardware? What do we not want to be liable for?
+Safety features: 
+- confine to volume? 
+  - Software beam attenuation maps in Pangolin: http://www.laserist.org/Laserist/tech_tips_2.html
+- What is guaranteed in hardware? 
+- What do we not want to be liable for?
 
 How to FFT in nw.js. Web audio API? 
 

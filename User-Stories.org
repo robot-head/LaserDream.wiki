@@ -26,3 +26,10 @@
 + Operator enables beat from midi clock via button
 + Operator sees a flashing beat throbber indicator when midi clock mode is enabled
 
+*** Active operation from laser desk, beat matching from audio input
+
++ Operator wants to time a pattern to the music in the performance space
++ Operator selects audio input source (microphone or line-in)
++ Operator enables beat from audio input
++ Operator sees a flashing beat throbber indicator showing detected bpm
+

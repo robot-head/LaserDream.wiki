@@ -1,1 +1,20 @@
 * LaserDream user stories
+
+** Live Performance
+
+*** Active operation from laser desk, pattern cueing
+
+* Operator has a palette of patterns that they can select from.
+* Operator clicks a pattern to begin playback on lasers
+* Operator sees preview of what the audience is seeing
+* Operator cues the next pattern and watches a preview of what it will look like to the crowd
+* Operator presses a button to swap from current pattern to the one in the preview area
+* Preview area goes dark
+
+*** Active operation from laser desk, beat matching manually
+
+* Operator wants to time a pattern to the music in the performance space
+* Operator taps tempo via keyboard press, mouse click on tap button, or midi/osc message
+* Operator sees a flashing beat throbber indicator and continues tapping until very close to the right tempo
+* Operator nudges tempo up or down using keyboard press, mouse click on nudge buttons, or midi/osc message until tempo is exactly right
+* Operator retriggers downbeat / start of bar via keyboard press, mouse click on retrigger button, or midi/osc message

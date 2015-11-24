@@ -1,4 +1,4 @@
-### Existing software packages
+### Existing show control software
 
 - [LaserShow Express (LSX)](http://innolasers.com/ebay/laser_diode/LSX.php)
 - [ILD SOS](https://innolasers.com/shop/index.php?id_product=16&controller=product)
@@ -14,3 +14,7 @@
 - [MediaLas M III](http://www.medialas-showlaser.de/m3.html)
    - has 3D preview
 - [Mamba Elements](http://www.medialas-showlaser.de/mamba_elements.html?&L=1)
+
+### Safety software
+
+- [LAZAN Laser Hazard Analysis](https://www.rli.com/Products/lazan.aspx)

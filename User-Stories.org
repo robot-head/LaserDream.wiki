@@ -33,3 +33,18 @@
 + Operator enables beat from audio input
 + Operator sees a flashing beat throbber indicator showing detected bpm
 
+*** Auto-show configuration, beat locked
++ Operator moves slider configuring minimum time delta between patterns
++ Operator enables toggle for pattern change on beat
+
+*** Auto-show configuration, set interval
++ Operator moves slider configuring minimum time delta between patterns
++ Operator disables toggle for pattern change on beat
++ Operator enables toggle for pattern change on interval
++ Pattern changes after interval timing
+
+*** Active operation to passive auto-show mode
+
++ Operator wants to take a break from active operation but doesn't want the lasers to become repetitive and boring
++ Operator enables auto-show mode from button
++ Laser show changes patterns based on auto-show configuration

@@ -12,6 +12,7 @@ ILDA Test Pattern
 Regulatory Paperwork
 - [FDA Variance Form 21 CFR 1040.11(c)](http://www.fda.gov/downloads/AboutFDA/ReportsManualsForms/Forms/UCM080788.pdf)
 - [CRDH Notice 51](http://www.cdrh.us/pdf/laser-notice-51.pdf)
+- [FAA Notification for outdoor shows](http://www.faa.gov/documentLibrary/media/Advisory_Circular/AC70-1.pdf)
 
 Ether Dream Laser DAC
 - [Developer Manual](http://ether-dream.com/manual.html)

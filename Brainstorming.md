@@ -45,6 +45,9 @@ Safety features:
 - confine to volume? Yes, absolutely.  We need to support projection zones
   - Software beam attenuation maps in Pangolin: http://www.laserist.org/Laserist/tech_tips_2.html
 - What is guaranteed in hardware? Nothing
+
+> Almost nothing. In terms of protecting you from the hardware: some lasers have "scan-fail protection", which monitors the galvo signals and turns off the lasers if the galvos aren't moving sufficiently in at least one axis. Many don't. Without scan-fail, if you send a fixed voltage to the X and Y inputs and full signal into the color channels, the laser will happily burn a hole in your wall. As for protecting the hardware from you: very little. If you send something really nasty into the galvos, like full-power white noise, the *best* case scenario is that overcurrent protection on the galvo driver board will trip. The worst-case scenario is that a mirror snaps.
+
 - What do we not want to be liable for? 
 
 How to FFT in nw.js. Web audio API? 

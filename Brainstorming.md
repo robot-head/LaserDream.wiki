@@ -31,6 +31,16 @@ No, the atomic unit of control is a signed 16 bit x and y value, and an unsigned
 
 Since we're not sending moves, but instead points, we have to calculate lots of things in order to successfully drive galvos.  For instance, to draw a line, you have to send a few dwell points at the beginning, subdivide the length of the line into N additional points, and then send a few dwell points at the end.
 
+> The basic unit is a tuple of `(x, y, color)`, where color is usually RGB (but some projectors are monochrome, and some on the very high end have extra colors to give an extremely wide gamut). Laser people call this a "point", but "sample" would be a better term, since it's basically just a PCM stream that's then converted to analog by the DAC and fed into the laser projector. It's a lot like audio, but DC-coupled. Inside the projector, there's very little signal processing going on. The R, G, and B signals control the current through each set of laser diodes. The X and Y are used as the control input for the galvo drivers, which are PID control loops implemented in the analog domain with a whole bunch of opamps.
+
+> The term "point rate", measured in kpps, can refer to two different things. One is the PCM sample rate of the digital-to-analog converter. The other is a measure of the performance of the galvos, in terms of an industry-standard test pattern (a defined sequence of samples): a galvo set being rated at "30 kpps" means "when you project the ILDA test pattern through this at 30 kpps, parts of it are distorted in a given way". (This roughly correlates with the -3dB point at a given signal magnitude, I think. Or maybe slew rate. I dunno.)
+
+> The industry standard baseline for galvo performance is 30kpps, meaning "when you feed the test pattern to these at 30k samples per second, the output isn't overly distorted". This means that one generally also runs the DAC at 30ksps, though there's no good reason for that correlation to exist...
+
+> Finally, a few things to watch out for: there's generally an offset on the order of 100uS ("a few points") between the galvos (X, Y) and the diode controllers (R, G, B) - the galvos lag behind. This can be compensated for by inserting a delay before the ADC, and/or by being conservative with the patterns (inserting dwell time at the beginning/end of lines, as Matt said).
+
+> Hope that helps - I'm not sure what your electronics and signal processing experience are, so I may be talking at either too high or too low a level here. :)
+
 Safety features: 
 - confine to volume? Yes, absolutely.  We need to support projection zones
   - Software beam attenuation maps in Pangolin: http://www.laserist.org/Laserist/tech_tips_2.html
@@ -65,4 +75,3 @@ Five-finger Leap Motion OSC control demo
 Feature to output masking path for laser cutter?
 
 Is there a role for http://github.com/TonicAudio/Tonic (via Emscripten or native?)
-
